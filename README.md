@@ -34,8 +34,3 @@ Programmer focused on building practical things and getting better with every pr
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-## 📊 GitHub Stats
-
-![Nikola's GitHub stats](https://github-readme-stats.vercel.app/api?username=Nikolawut&show_icons=true&theme=tokyonight)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Nikolawut&layout=compact&theme=tokyonight)
