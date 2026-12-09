@@ -37,5 +37,5 @@ Programmer focused on building practical things and getting better with every pr
 
 ## 📊 GitHub Stats
 
-![Nikola's GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight)
+![Nikola's GitHub stats](https://github-readme-stats.vercel.app/api?username=NikolaWut&show_icons=true&theme=tokyonight)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=NikolaWut&layout=compact&theme=tokyonight)
